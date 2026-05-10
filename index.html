@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">  
+    <script src="script.js" defer></script>   
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+            <h1>HOME</h1>
+            <div class="score-box" id="score">0</div>
+            <div class="add-points">
+                <div class="add-points">
+                <button class="add-1" onclick="add1(score)">+1</button>
+                <button class="add-2" onclick="add2(score)">+2</button>
+                <button class="add-3" onclick="add3(score)">+3</button>
+                </div>
+                <button class="reset" onclick="reset(score)">RESET</button>
+            </div>
+
+        </div>
+        <div class="box">
+            <h1>GUEST</h1>
+            <div class="score-box" id="guest-score">0</div>
+            <div class="add-points">
+                <button class="add-1" onclick="add1(guestScore)">+1</button>
+                <button class="add-2" onclick="add2(guestScore)">+2</button>
+                <button class="add-3" onclick="add3(guestScore)">+3</button>
+            </div>
+                <button class="reset" onclick="reset(guestScore)">RESET</button>
+            </div>
+        </div>
+    </div>
+    
+</body>
+</html>

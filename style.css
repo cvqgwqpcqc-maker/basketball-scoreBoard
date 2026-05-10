@@ -1,0 +1,52 @@
+@font-face {
+    font-family: "Frestype";
+    src: url("./frestype-atlethic.outline.ttf");
+    font-weight: light;
+}
+
+body{
+    font-family: "Frestype", sans-serif;
+    background-color: #150442;
+    color: white;
+    
+
+}
+
+.container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 50px;
+    text-align: center;  
+
+}
+.score-box{
+    background-color: #000000;
+    padding: 20px;
+    border-radius: 10px;
+    width: 350px;
+    height: 350px;
+    text-align: center;
+    font-size: 200px;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    color: red
+   
+}
+
+h1{
+    font-family: "Arial", sans-serif;
+    font-size: 90px;
+    margin-bottom: 20px;
+}
+button{
+    padding: 30px 30px;
+    font-size: 20px;
+    margin: 10px;
+    border: 1px solid white;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+    background-color: transparent;
+}
